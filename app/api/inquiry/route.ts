@@ -3,7 +3,7 @@ import { NextResponse } from "next/server";
 
 export async function POST(request: Request) {
   try {
-    const webhookUrl = process.env.LEADFLOW_INTAKE_WEBHOOK_URL;
+    const webhookUrl = process.env.LEADFLOW_INTAKE_WEBHOOK_URL_CLOUD;
 
     if (!webhookUrl) {
       return NextResponse.json(
